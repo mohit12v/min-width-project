@@ -1,0 +1,1296 @@
+/* *{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+  body{
+    background-color: teal;
+    color: black;
+  }
+   header {
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+    /* background-color: black; */
+    align-items: center;
+    text-align: center;
+    /* margin-left: 40px; */
+  }
+  .logo {
+    font-size: 20px;
+    justify-content: center;
+    margin-left: 5px;
+    color: black;
+  }
+  nav {
+    display: flex;
+    gap: 15px;
+    margin-left: 140px;
+  }
+  nav a {
+    text-decoration: none;
+    color: black;
+  }
+  .hero {
+    min-height: 80vh;
+    min-width: 140vw;
+    /* width: 100%; */
+    /* width: 660px;
+    height: 600px; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    /* padding: 40px 20px; */
+    background-image: url(./asset/main-1.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    /* margin-left: 150px; */
+  }
+  .btn {
+    height: 30px;
+    width: 150px;
+    border: 2px solid black;
+    background-color: green;
+    border-radius: 5px;
+    color: black;
+    text-decoration: none;
+    display: inline-block;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    padding-top: 5px;
+    border: none;
+  }
+  #about {
+    height: 200px;
+    width: 500px;
+    border: 2px solid black;
+    margin-top: 50px;
+    justify-content: center;
+    text-align: center;
+    margin-left: 90px;
+    background-color: white;
+    border: none;
+    align-items: center;
+    padding-top: 40px;
+    border-radius: 10px;
+  }
+  .section-highlights {
+    height: 350px;
+    width: 500px;
+    border: 2px solid black;
+    justify-content: center;
+  }
+  #highlights {
+    margin-left: 90px;
+    margin-top: 50px;
+    background-color: white;
+    border: 2px solid black;
+    justify-content: center;
+    text-align: center;
+    border-radius: 10px;
+    border: none;
+    padding-top: 30px;
+  }
+  .gallery {
+    height: 650px;
+    width: 600px;
+    border: 2px solid black;
+    margin-left: 40px;
+    margin-top: 50px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-color: white;
+    border-radius: 10px;
+    border: none;
+    padding-top: 10px;
+  }
+  .gallery-item img {
+    height: 100px;
+    width: 100px;
+  }
+  .set {
+    margin-left: 300px;
+  }
+  .set-1 {
+    margin-left: -300px;
+  }
+  .pricing {
+    height: 300px;
+    width: 600px;
+    border: 2px solid black;
+    margin-left: 40px;
+    margin-top: 50px;
+    border-radius: 10px;
+    background-color: white;
+    border: none;
+    padding-top: 10px;
+  }
+  .pricing h2 {
+    text-align: center;
+    justify-content: center;
+  }
+  .pricing-row {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    gap: 10px;
+  }
+  .section-testimonials {
+    /* display: flex; */
+    height: 300px;
+    width: 600px;
+    border: 2px solid black;
+    margin-left: 40px;
+    margin-top: 50px;
+    background-color: white;
+    border: none;
+    padding-top: 10px;
+    border-radius: 10px;
+  }
+  .section-testimonials h2 {
+    text-align: center;
+    justify-content: center;
+  }
+  .test-row {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+  }
+  .test-card {
+    height: 190px;
+    width: 200px;
+    border: 2px solid black;
+    border: none;
+    background-color: aquamarine;
+    border-radius: 10px;
+    text-align: center;
+    padding-top: 30px;
+  }
+  .contact {
+    /* display: flex; */
+    height: 350px;
+    width: 600px;
+    border: 2px solid black;
+    margin-left: 40px;
+    margin-top: 50px;
+    background-color: white;
+    border: none;
+    padding-top: 20px;
+    border-radius: 10px;
+  }
+  .contact h2 {
+    text-align: center;
+    justify-content: center;
+  }
+  .subtitle {
+    text-align: center;
+    justify-content: center;
+    padding-top: 10px;
+  }
+  .contact-wrapper {
+    display: flex;
+    padding-top: 30px;
+    gap: 20px;
+    justify-content: center;
+  }
+  .contact-info {
+    height: 150px;
+    width: 300px;
+    border: 2px solid black;
+    margin-left: 20px;
+    border: none;
+    padding-top: 10px;
+  }
+  .contact-form {
+    height: 150px;
+    width: 250px;
+    padding: 20px;
+    border: 2px solid black;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    font-size: 20px;
+    border: none;
+  }
+  .contact-form input,
+  .contact-form textarea {
+    padding: 10px;
+    border-radius: 8px;
+    font-size: 10px;
+    gap: 10px;
+  }
+  .footer{
+    width: 600px;
+    border: 2px solid black;
+    text-align: center;
+    justify-content: center;
+    color: white;
+    background-color: black;
+    margin-top: 50px;
+    margin-left: 40px;
+    border-radius: 10px;
+
+  } */
+
+/* Mobile Responsive */
+@media (max-width: 576px) {
+
+  header {
+    flex-direction: column;
+    gap: 15px;
+    padding: 15px;
+  }
+
+  .logo {
+    margin-left: 0;
+  }
+
+  nav {
+    margin-left: 0;
+    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .hero {
+    min-width: 100%;
+    min-height: 60vh;
+    padding: 20px;
+    background-position: center;
+  }
+
+  .hero-content {
+    padding: 20px;
+  }
+
+  .hero-content h1 {
+    font-size: 28px;
+  }
+
+  .hero-content p {
+    font-size: 14px;
+  }
+
+  #about {
+    width: 90%;
+    height: auto;
+    margin: 30px auto;
+    padding: 25px 15px;
+  }
+
+  .section-highlights {
+    width: 90%;
+    height: auto;
+    margin: 30px auto;
+    padding: 20px;
+  }
+
+  #highlights {
+    margin: 0;
+  }
+
+  .card-row {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 15px;
+  }
+
+  .card {
+    width: 100%;
+  }
+
+  .gallery {
+    width: 90%;
+    height: auto;
+    margin: 30px auto;
+    padding: 20px;
+  }
+
+  .gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+  }
+
+  .gallery-item img {
+    width: 100%;
+    height: 120px;
+    object-fit: cover;
+  }
+
+  .set,
+  .set-1 {
+    margin-left: 0;
+  }
+
+  .pricing {
+    width: 90%;
+    height: auto;
+    margin: 30px auto;
+    padding: 20px;
+  }
+
+  .pricing-row {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .price-card {
+    width: 100%;
+    padding: 15px;
+  }
+
+  .section-testimonials {
+    width: 90%;
+    height: auto;
+    margin: 30px auto;
+    padding: 20px;
+  }
+
+  .test-row {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .test-card {
+    width: 100%;
+    height: auto;
+    padding: 20px;
+  }
+
+  .contact {
+    width: 90%;
+    height: auto;
+    margin: 30px auto;
+    padding: 20px;
+  }
+
+  .contact-wrapper {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .contact-info {
+    width: 100%;
+    margin-left: 0;
+  }
+
+  .contact-form {
+    width: 100%;
+    height: auto;
+  }
+
+  .footer {
+    width: 90%;
+    margin: 30px auto;
+    padding: 15px;
+  }
+
+}
+
+
+
+@media (min-width: 768px) {
+  body {
+    background-color: greenyellow;
+    /* color: black; */
+    font-family: Arial, sans-serif;
+  }
+  header {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    /* background-color: black; */
+  }
+  .logo {
+    font-size: 20px;
+    justify-content: center;
+    margin-left: 5px;
+    color: black;
+  }
+  nav {
+    display: flex;
+    gap: 15px;
+  }
+  nav a {
+    text-decoration: none;
+    color: black;
+  }
+  .hero {
+    min-height: 83vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 40px 20px;
+    background-image: url(./asset/main-1.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+  }
+  .btn {
+    height: 30px;
+    width: 150px;
+    border: 2px solid black;
+    background-color: green;
+    border-radius: 5px;
+    color: black;
+    text-decoration: none;
+    display: inline-block;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    padding-top: 5px;
+    border: none;
+  }
+  #about {
+    height: 200px;
+    width: 500px;
+    border: 2px solid black;
+    margin-top: 50px;
+    justify-content: center;
+    text-align: center;
+    margin-left: 130px;
+    background-color: white;
+    border: none;
+    align-items: center;
+    padding-top: 40px;
+    border-radius: 10px;
+  }
+  .section-highlights {
+    height: 350px;
+    width: 500px;
+    border: 2px solid black;
+    justify-content: center;
+  }
+  #highlights {
+    margin-left: 130px;
+    margin-top: 50px;
+    background-color: white;
+    border: 2px solid black;
+    justify-content: center;
+    text-align: center;
+    border-radius: 10px;
+    border: none;
+    padding-top: 30px;
+  }
+  .gallery {
+    height: 650px;
+    width: 600px;
+    border: 2px solid black;
+    margin-left: 85px;
+    margin-top: 50px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-color: white;
+    border-radius: 10px;
+    border: none;
+    padding-top: 10px;
+  }
+  .gallery-item img {
+    height: 100px;
+    width: 100px;
+  }
+  .set {
+    margin-left: 300px;
+  }
+  .set-1 {
+    margin-left: -300px;
+  }
+  .pricing {
+    height: 300px;
+    width: 600px;
+    border: 2px solid black;
+    margin-left: 90px;
+    margin-top: 50px;
+    border-radius: 10px;
+    background-color: white;
+    border: none;
+    padding-top: 10px;
+  }
+  .pricing h2 {
+    text-align: center;
+    justify-content: center;
+  }
+  .pricing-row {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    gap: 10px;
+  }
+  .section-testimonials {
+    /* display: flex; */
+    height: 300px;
+    width: 600px;
+    border: 2px solid black;
+    margin-left: 90px;
+    margin-top: 50px;
+    background-color: white;
+    border: none;
+    padding-top: 10px;
+    border-radius: 10px;
+  }
+  .section-testimonials h2 {
+    text-align: center;
+    justify-content: center;
+  }
+  .test-row {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+  }
+  .test-card {
+    height: 190px;
+    width: 200px;
+    border: 2px solid black;
+    border: none;
+    background-color: aquamarine;
+    border-radius: 10px;
+    text-align: center;
+    padding-top: 30px;
+  }
+  .contact {
+    /* display: flex; */
+    height: 350px;
+    width: 600px;
+    border: 2px solid black;
+    margin-left: 90px;
+    margin-top: 50px;
+    background-color: white;
+    border: none;
+    padding-top: 20px;
+    border-radius: 10px;
+  }
+  .contact h2 {
+    text-align: center;
+    justify-content: center;
+  }
+  .subtitle {
+    text-align: center;
+    justify-content: center;
+    padding-top: 10px;
+  }
+  .contact-wrapper {
+    display: flex;
+    padding-top: 30px;
+    gap: 20px;
+    justify-content: center;
+  }
+  .contact-info {
+    height: 150px;
+    width: 300px;
+    border: 2px solid black;
+    margin-left: 20px;
+    border: none;
+    padding-top: 10px;
+  }
+  .contact-form {
+    height: 150px;
+    width: 250px;
+    padding: 20px;
+    border: 2px solid black;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    font-size: 20px;
+    border: none;
+  }
+  .contact-form input,
+  .contact-form textarea {
+    padding: 10px;
+    border-radius: 8px;
+    font-size: 10px;
+    gap: 10px;
+  }
+  .footer{
+    height: 100%;
+    width: auto;
+    border: 2px solid black;
+    text-align: center;
+    justify-content: center;
+    color: white;
+    background-color: black;
+    margin-top: 50px;
+
+  }
+}
+@media (min-width:999px) {
+    body{
+    background-color: blueviolet;
+    color: black;
+}
+ header {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    /* background-color: black; */
+  }
+  .logo {
+    font-size: 20px;
+    justify-content: center;
+    margin-left: 5px;
+    color: black;
+  }
+  nav {
+    display: flex;
+    gap: 15px;
+  }
+  nav a {
+    text-decoration: none;
+    color: black;
+  }
+  .hero {
+    min-height: 83vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 40px 20px;
+    background-image: url(./asset/main-1.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+  }
+  .btn {
+    height: 30px;
+    width: 150px;
+    border: 2px solid black;
+    background-color: green;
+    border-radius: 5px;
+    color: black;
+    text-decoration: none;
+    display: inline-block;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    padding-top: 5px;
+    border: none;
+  }
+  #about {
+    height: 200px;
+    width: 500px;
+    border: 2px solid black;
+    margin-top: 50px;
+    justify-content: center;
+    text-align: center;
+    margin-left: 230px;
+    background-color: white;
+    border: none;
+    align-items: center;
+    padding-top: 40px;
+    border-radius: 10px;
+  }
+  .section-highlights {
+    height: 350px;
+    width: 500px;
+    border: 2px solid black;
+    justify-content: center;
+  }
+  #highlights {
+    margin-left: 230px;
+    margin-top: 50px;
+    background-color: white;
+    border: 2px solid black;
+    justify-content: center;
+    text-align: center;
+    border-radius: 10px;
+    border: none;
+    padding-top: 30px;
+  }
+  .gallery {
+    height: 650px;
+    width: 600px;
+    border: 2px solid black;
+    margin-left: 180px;
+    margin-top: 50px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-color: white;
+    border-radius: 10px;
+    border: none;
+    padding-top: 10px;
+  }
+  .gallery-item img {
+    height: 100px;
+    width: 100px;
+  }
+  .set {
+    margin-left: 300px;
+  }
+  .set-1 {
+    margin-left: -300px;
+  }
+  .pricing {
+    height: 300px;
+    width: 600px;
+    border: 2px solid black;
+    margin-left: 180px;
+    margin-top: 50px;
+    border-radius: 10px;
+    background-color: white;
+    border: none;
+    padding-top: 10px;
+  }
+  .pricing h2 {
+    text-align: center;
+    justify-content: center;
+  }
+  .pricing-row {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    gap: 10px;
+  }
+  .section-testimonials {
+    /* display: flex; */
+    height: 300px;
+    width: 600px;
+    border: 2px solid black;
+    margin-left: 180px;
+    margin-top: 50px;
+    background-color: white;
+    border: none;
+    padding-top: 10px;
+    border-radius: 10px;
+  }
+  .section-testimonials h2 {
+    text-align: center;
+    justify-content: center;
+  }
+  .test-row {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+  }
+  .test-card {
+    height: 190px;
+    width: 200px;
+    border: 2px solid black;
+    border: none;
+    background-color: aquamarine;
+    border-radius: 10px;
+    text-align: center;
+    padding-top: 30px;
+  }
+  .contact {
+    /* display: flex; */
+    height: 350px;
+    width: 600px;
+    border: 2px solid black;
+    margin-left: 180px;
+    margin-top: 50px;
+    background-color: white;
+    border: none;
+    padding-top: 20px;
+    border-radius: 10px;
+  }
+  .contact h2 {
+    text-align: center;
+    justify-content: center;
+  }
+  .subtitle {
+    text-align: center;
+    justify-content: center;
+    padding-top: 10px;
+  }
+  .contact-wrapper {
+    display: flex;
+    padding-top: 30px;
+    gap: 20px;
+    justify-content: center;
+  }
+  .contact-info {
+    height: 150px;
+    width: 300px;
+    border: 2px solid black;
+    margin-left: 20px;
+    border: none;
+    padding-top: 10px;
+  }
+  .contact-form {
+    height: 150px;
+    width: 250px;
+    padding: 20px;
+    border: 2px solid black;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    font-size: 20px;
+    border: none;
+  }
+  .contact-form input,
+  .contact-form textarea {
+    padding: 10px;
+    border-radius: 8px;
+    font-size: 10px;
+    gap: 10px;
+  }
+  .footer{
+    height: 100%;
+    border: 2px solid black;
+    text-align: center;
+    justify-content: center;
+    color: white;
+    background-color: black;
+    margin-top: 50px;
+
+  }
+}
+@media (min-width:1200px) {
+    body{
+    background-color: steelblue;
+    color: black;
+
+}
+ header {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    /* background-color: black; */
+  }
+  .logo {
+    font-size: 20px;
+    justify-content: center;
+    margin-left: 5px;
+    color: black;
+  }
+  nav {
+    display: flex;
+    gap: 15px;
+  }
+  nav a {
+    text-decoration: none;
+    color: black;
+  }
+  .hero {
+    min-height: 83vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 40px 20px;
+    background-image: url(./asset/main-1.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+  }
+  .btn {
+    height: 30px;
+    width: 150px;
+    border: 2px solid black;
+    background-color: green;
+    border-radius: 5px;
+    color: black;
+    text-decoration: none;
+    display: inline-block;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    padding-top: 5px;
+    border: none;
+  }
+  #about {
+    height: 200px;
+    width: 500px;
+    border: 2px solid black;
+    margin-top: 50px;
+    justify-content: center;
+    text-align: center;
+    margin-left: 350px;
+    background-color: white;
+    border: none;
+    align-items: center;
+    padding-top: 40px;
+    border-radius: 10px;
+  }
+  .section-highlights {
+    height: 350px;
+    width: 500px;
+    border: 2px solid black;
+    justify-content: center;
+  }
+  #highlights {
+    margin-left: 350px;
+    margin-top: 50px;
+    background-color: white;
+    border: 2px solid black;
+    justify-content: center;
+    text-align: center;
+    border-radius: 10px;
+    border: none;
+    padding-top: 30px;
+  }
+  .gallery {
+    height: 650px;
+    width: 600px;
+    border: 2px solid black;
+    margin-left: 300px;
+    margin-top: 50px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-color: white;
+    border-radius: 10px;
+    border: none;
+    padding-top: 10px;
+  }
+  .gallery-item img {
+    height: 100px;
+    width: 100px;
+  }
+  .set {
+    margin-left: 300px;
+  }
+  .set-1 {
+    margin-left: -300px;
+  }
+  .pricing {
+    height: 300px;
+    width: 600px;
+    border: 2px solid black;
+    margin-left: 300px;
+    margin-top: 50px;
+    border-radius: 10px;
+    background-color: white;
+    border: none;
+    padding-top: 10px;
+  }
+  .pricing h2 {
+    text-align: center;
+    justify-content: center;
+  }
+  .pricing-row {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    gap: 10px;
+  }
+  .section-testimonials {
+    /* display: flex; */
+    height: 300px;
+    width: 600px;
+    border: 2px solid black;
+    margin-left: 300px;
+    margin-top: 50px;
+    background-color: white;
+    border: none;
+    padding-top: 10px;
+    border-radius: 10px;
+  }
+  .section-testimonials h2 {
+    text-align: center;
+    justify-content: center;
+  }
+  .test-row {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+  }
+  .test-card {
+    height: 190px;
+    width: 200px;
+    border: 2px solid black;
+    border: none;
+    background-color: aquamarine;
+    border-radius: 10px;
+    text-align: center;
+    padding-top: 30px;
+  }
+  .contact {
+    /* display: flex; */
+    height: 350px;
+    width: 600px;
+    border: 2px solid black;
+    margin-left: 300px;
+    margin-top: 50px;
+    background-color: white;
+    border: none;
+    padding-top: 20px;
+    border-radius: 10px;
+  }
+  .contact h2 {
+    text-align: center;
+    justify-content: center;
+  }
+  .subtitle {
+    text-align: center;
+    justify-content: center;
+    padding-top: 10px;
+  }
+  .contact-wrapper {
+    display: flex;
+    padding-top: 30px;
+    gap: 20px;
+    justify-content: center;
+  }
+  .contact-info {
+    height: 150px;
+    width: 300px;
+    border: 2px solid black;
+    margin-left: 20px;
+    border: none;
+    padding-top: 10px;
+  }
+  .contact-form {
+    height: 150px;
+    width: 250px;
+    padding: 20px;
+    border: 2px solid black;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    font-size: 20px;
+    border: none;
+  }
+  .contact-form input,
+  .contact-form textarea {
+    padding: 10px;
+    border-radius: 8px;
+    font-size: 10px;
+    gap: 10px;
+  }
+  .footer{
+    height: 100%;
+    border: 2px solid black;
+    text-align: center;
+    justify-content: center;
+    color: white;
+    background-color: black;
+    margin-top: 50px;
+
+  }
+}
+@media (min-width:1400px) {
+   
+  body{
+    background-color: rgb(185, 82, 158);
+    color: black;
+}
+ header {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    /* background-color: black; */
+  }
+  .logo {
+    font-size: 20px;
+    justify-content: center;
+    margin-left: 5px;
+    color: black;
+  }
+  nav {
+    display: flex;
+    gap: 15px;
+  }
+  nav a {
+    text-decoration: none;
+    color: black;
+  }
+  .hero {
+    min-height: 83vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 40px 20px;
+    background-image: url(./asset/main-1.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+  }
+  .btn {
+    height: 30px;
+    width: 150px;
+    border: 2px solid black;
+    background-color: green;
+    border-radius: 5px;
+    color: black;
+    text-decoration: none;
+    display: inline-block;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    padding-top: 5px;
+    border: none;
+  }
+  #about {
+    height: 200px;
+    width: 500px;
+    border: 2px solid black;
+    margin-top: 50px;
+    justify-content: center;
+    text-align: center;
+    margin-left: 470px;
+    background-color: white;
+    border: none;
+    align-items: center;
+    padding-top: 40px;
+    border-radius: 10px;
+  }
+  .section-highlights {
+    height: 350px;
+    width: 500px;
+    border: 2px solid black;
+    justify-content: center;
+  }
+  #highlights {
+    margin-left: 470px;
+    margin-top: 50px;
+    background-color: white;
+    border: 2px solid black;
+    justify-content: center;
+    text-align: center;
+    border-radius: 10px;
+    border: none;
+    padding-top: 30px;
+  }
+  .gallery {
+    height: 650px;
+    width: 600px;
+    border: 2px solid black;
+    margin-left: 415px;
+    margin-top: 50px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-color: white;
+    border-radius: 10px;
+    border: none;
+    padding-top: 10px;
+  }
+  .gallery-item img {
+    height: 100px;
+    width: 100px;
+  }
+  .set {
+    margin-left: 300px;
+  }
+  .set-1 {
+    margin-left: -300px;
+  }
+  .pricing {
+    height: 300px;
+    width: 600px;
+    border: 2px solid black;
+    margin-left: 420px;
+    margin-top: 50px;
+    border-radius: 10px;
+    background-color: white;
+    border: none;
+    padding-top: 10px;
+  }
+  .pricing h2 {
+    text-align: center;
+    justify-content: center;
+  }
+  .pricing-row {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    gap: 10px;
+  }
+  .section-testimonials {
+    /* display: flex; */
+    height: 300px;
+    width: 600px;
+    border: 2px solid black;
+    margin-left: 420px;
+    margin-top: 50px;
+    background-color: white;
+    border: none;
+    padding-top: 10px;
+    border-radius: 10px;
+  }
+  .section-testimonials h2 {
+    text-align: center;
+    justify-content: center;
+  }
+  .test-row {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+  }
+  .test-card {
+    height: 190px;
+    width: 200px;
+    border: 2px solid black;
+    border: none;
+    background-color: aquamarine;
+    border-radius: 10px;
+    text-align: center;
+    padding-top: 30px;
+  }
+  .contact {
+    /* display: flex; */
+    height: 350px;
+    width: 600px;
+    border: 2px solid black;
+    margin-left: 420px;
+    margin-top: 50px;
+    background-color: white;
+    border: none;
+    padding-top: 20px;
+    border-radius: 10px;
+  }
+  .contact h2 {
+    text-align: center;
+    justify-content: center;
+  }
+  .subtitle {
+    text-align: center;
+    justify-content: center;
+    padding-top: 10px;
+  }
+  .contact-wrapper {
+    display: flex;
+    padding-top: 30px;
+    gap: 20px;
+    justify-content: center;
+  }
+  .contact-info {
+    height: 150px;
+    width: 300px;
+    border: 2px solid black;
+    margin-left: 20px;
+    border: none;
+    padding-top: 10px;
+  }
+  .contact-form {
+    height: 150px;
+    width: 250px;
+    padding: 20px;
+    border: 2px solid black;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    font-size: 20px;
+    border: none;
+  }
+  .contact-form input,
+  .contact-form textarea {
+    padding: 10px;
+    border-radius: 8px;
+    font-size: 10px;
+    gap: 10px;
+  }
+  .footer{
+    height: 100%;
+    border: 2px solid black;
+    text-align: center;
+    justify-content: center;
+    color: white;
+    background-color: black;
+    margin-top: 50px;
+
+  }
+}
