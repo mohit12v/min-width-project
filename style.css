@@ -241,3 +241,9 @@ nav a {
   margin-left: 40px;
   border-radius: 10px;
 }
+.over{
+  margin-left: 450px;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
