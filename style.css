@@ -77,11 +77,14 @@ nav a {
   justify-content: center;
   text-align: center;
   margin-left: 90px;
-  background-color: white;
+  background-color: grey;
   border: none;
   align-items: center;
   padding-top: 40px;
   border-radius: 10px;
+}
+#about p {
+  margin-top: 20px;
 }
 .section-highlights {
   height: 350px;
@@ -90,15 +93,18 @@ nav a {
   justify-content: center;
 }
 #highlights {
-  margin-left: 90px;
+  margin-left: 110px;
   margin-top: 50px;
-  background-color: white;
+  background-color: grey;
   border: 2px solid black;
   justify-content: center;
   text-align: center;
   border-radius: 10px;
   border: none;
   padding-top: 30px;
+}
+.card {
+  margin-top: 30px;
 }
 .gallery {
   height: 650px;
@@ -109,7 +115,7 @@ nav a {
   justify-content: center;
   align-items: center;
   text-align: center;
-  background-color: white;
+  background-color: grey;
   border-radius: 10px;
   border: none;
   padding-top: 10px;
@@ -131,21 +137,33 @@ nav a {
   margin-left: 40px;
   margin-top: 50px;
   border-radius: 10px;
-  background-color: white;
+  background-color: grey;
   border: none;
   padding-top: 10px;
 }
-.pricing h2 {
+#pricing h2 {
   text-align: center;
   justify-content: center;
+  margin-top: 20px;
 }
 .pricing-row {
   display: flex;
   justify-content: center;
   text-align: center;
   align-items: center;
+  gap: 20px;
+  padding: 20px;
+}
+.pricing p {
+  margin-top: 10px;
+}
+#pricing > ul > li {
+  padding: 10px;
   gap: 10px;
 }
+/* .new {
+  margin-top: 10px;
+} */
 .section-testimonials {
   /* display: flex; */
   height: 300px;
@@ -153,7 +171,7 @@ nav a {
   border: 2px solid black;
   margin-left: 40px;
   margin-top: 50px;
-  background-color: white;
+  background-color: grey;
   border: none;
   padding-top: 10px;
   border-radius: 10px;
@@ -172,10 +190,11 @@ nav a {
   width: 200px;
   border: 2px solid black;
   border: none;
-  background-color: aquamarine;
+  background-color: white;
   border-radius: 10px;
   text-align: center;
-  padding-top: 30px;
+  padding-top: 40px;
+  margin-top: 20px;
 }
 .contact {
   /* display: flex; */
@@ -184,7 +203,7 @@ nav a {
   border: 2px solid black;
   margin-left: 40px;
   margin-top: 50px;
-  background-color: white;
+  background-color: grey;
   border: none;
   padding-top: 20px;
   border-radius: 10px;
@@ -212,6 +231,9 @@ nav a {
   border: none;
   padding-top: 10px;
 }
+.contact-info p {
+  padding: 10px;
+}
 .contact-form {
   height: 150px;
   width: 250px;
@@ -223,6 +245,7 @@ nav a {
   font-size: 20px;
   border: none;
 }
+
 .contact-form input,
 .contact-form textarea {
   padding: 10px;
@@ -241,9 +264,168 @@ nav a {
   margin-left: 40px;
   border-radius: 10px;
 }
-.over{
+.over {
   margin-left: 450px;
   justify-content: center;
   align-items: center;
   text-align: center;
+}
+
+/* min width 575px */
+
+@media (min-width: 575px) {
+  body {
+    width: 100%;
+    overflow-x: hidden;
+  }
+
+  header {
+    width: 100%;
+  }
+
+  nav {
+    width: 100%;
+    gap: 10px;
+    padding: 15px 5px;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+  }
+
+  .logo {
+    font-size: 18px;
+  }
+
+  nav a {
+    font-size: 13px;
+  }
+
+  .hero {
+    width: 100%;
+    min-height: 70vh;
+    background-position: center;
+  }
+
+  .hero-content {
+    padding: 20px;
+  }
+
+  .hero-content h1 {
+    font-size: 30px;
+  }
+
+  .hero-content p {
+    font-size: 15px;
+  }
+
+  .over {
+    width: 100%;
+    margin-left: 0;
+  }
+
+  #about {
+    width: 60%;
+    height: auto;
+    min-height: 200px;
+    margin: 40px auto;
+    padding: 30px;
+  }
+
+  .section-highlights {
+    width: 60%;
+    height: auto;
+    margin: 40px auto;
+    padding: 25px;
+  }
+
+  .card {
+    margin-top: 20px;
+  }
+
+  .gallery {
+    width: 60%;
+    height: auto;
+    margin: 40px auto;
+    padding: 20px;
+  }
+
+  .gallery-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .gallery-item img {
+    width: 130px;
+    height: 110px;
+    object-fit: cover;
+  }
+
+  .set,
+  .set-1 {
+    margin-left: 0;
+  }
+
+  .pricing {
+    width: 60%;
+    height: auto;
+    margin: 40px auto;
+    padding: 20px;
+  }
+
+  .pricing-row {
+    flex-wrap: wrap;
+    gap: 40px;
+  }
+
+  .price-card {
+    width: 45%;
+  }
+
+  .section-testimonials {
+    width: 60%;
+    height: auto;
+    margin: 40px auto;
+    padding: 20px;
+  }
+
+  .test-row {
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  .test-card {
+    width: 45%;
+    height: auto;
+    min-height: 190px;
+    padding: 25px 10px;
+  }
+
+  .contact {
+    width: 60%;
+    height: auto;
+    margin: 40px auto;
+    padding: 20px;
+  }
+
+  .contact-wrapper {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .contact-info {
+    width: 90%;
+    margin-left: 0;
+  }
+
+  .contact-form {
+    width: 90%;
+    height: auto;
+  }
+
+  .footer {
+    width: 60%;
+    margin: 40px auto;
+    padding: 15px;
+  }
 }
